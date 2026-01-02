@@ -1,0 +1,5 @@
+# ignore all
+*
+# add files here
+!.gitignore
+!reboot_installer.sh
